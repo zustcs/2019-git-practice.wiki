@@ -58,3 +58,5 @@
 看了上面的内容后，相信你应该了解了`git`对代码的大致保存过程有了相应的了解，也不难脑补出团队成员间代码和合并过程
 
 在接下来的章节中将具体介绍相关的指令
+
+[下一章 Git基本操作](https://github.com/zustcs/2019-git-practice/wiki/%E7%AC%AC%E4%BA%8C%E7%AB%A0-Git%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
