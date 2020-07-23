@@ -94,10 +94,10 @@ brew install git
 
 - [ ] `Initialize this repository with a README`是自动生成一个`README.md`文件（不选）
 
-![2-1](./pic/2-1.png)
+![2-1](pic/2-1.png)
 
 点击`Create repository`创建项目
 
 完成后如图所示
 
-![2-2](./pic/2-2.png)
+![2-2](pic/2-2.png)
