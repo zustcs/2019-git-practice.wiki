@@ -42,6 +42,36 @@
 
 钉钉群里上传了`Windows`版本的git安装包，根据系统的位数选择安装就行
 
+下面提一点可选项：
+
+![install](pic/2-3.png)
+
+勾选了`Windows Explorer integration`的话会在右键菜单栏里增加两个快捷方式
+
+![menu](pic/2-4.png)
+
+`Git GUI`提供了`Git`操作的可视化界面，基本用不到，觉得菜单里碍眼可以不勾选
+
+![ps](pic/2-7.png)
+
+`Git Bash`一般也用不太到，使用`Windows`自带的`PowerShell`也可以满足，在文件夹内`Shift+右键`就可以出现，觉得菜单里碍眼可以不勾选
+
+![ps](pic/2-5.png)
+
+![Git Bash](pic/2-6.png)
+
+`Associate .git*` &`Associate .sh` 是为两个后缀的文件添加关联软件
+
+`.git*`是指一些有关`git`的配置文件会关联记事本之类的编辑器
+
+`.sh`是`Linux`内的`bash`脚本文件，和`Windows`中`.bat`的文件是一个道理
+
+如果以后有需要可以写一些有关`Git`操作的脚本来辅助你快速完成相关操作，双击就可以在`Git Bash`里直接执行了
+
+----
+
+上面的图文不理解也没事，一路`Next`下去就行
+
 #### Mac
 
 可以先安装`Homebrew`
@@ -60,25 +90,54 @@ brew install git
 
 因为我的开发环境是`Windows`，所以后面的截图也都以`Windows`的环境为主，不过`Mac`的操作也都是类似的
 
+上面`Mac`的操作是搜索出来的，不保证绝对有效，使用第一段指令的时候可能需要用到梯子
+
 #### 题外话
 
 `Windows`、`Mac`、`Linux`等系统都是不错的开发环境，各有各的优点和缺点
 
-请不要被网上的无脑吹蛊惑了，因为大部分情况都是知识储备不足......
+如果看到类似于`Windows是最垃圾的开发平台`的话，请务必给一个差评
 
-希望大家不要形成鄙视链！
+不要被网上的无脑吹蛊惑了，因为大部分鄙视的形成都是知识储备不足......
 
-希望大家不要形成鄙视链！
+希望大家独立思考，不要形成鄙视链！
 
-希望大家不要形成鄙视链！
+希望大家独立思考，不要形成鄙视链！
+
+希望大家独立思考，不要形成鄙视链！
+
+----
 
 ### 注册一个GitHub账号
 
 国内可以直接访问，但是速度较慢，可以使用钉钉群内发的工具
 
-访问[GitHub](https://github.com/)，填写用户名、邮箱、密码
+访问[注册页面](https://github.com/join)，填写用户名、邮箱、密码
 
-点击`Sign up`
+![sign up](pic/2-8.png)
+
+![verify](pic/2-9.png)
+
+验证完邮箱就可以正常使用了
+
+### 配置你的Git信息
+
+`Windows`中`Win+R`打开`运行`，在其中输入`cmd`回车，打开`命令提示符`（当然用`PowerShell`也行）
+
+输入以下指令：
+
+```bash
+git config --global user.email "注册的邮箱"
+git config --global user.name "注册的用户名"
+
+# 示例
+git config --global user.email "12345678@qq.com"
+git config --global user.name "zhengxukun"
+```
+
+`--global`指的是全局设定，也就是以后`commit`操作的时候会默认填入这些信息
+
+当然你也可以为不同的项目设置不同的`commit`作者信息，在项目目录内输入以上指令时去掉`--global`就行
 
 ### 创建一个仓库（项目）
 
@@ -98,6 +157,57 @@ brew install git
 
 点击`Create repository`创建项目
 
-完成后如图所示
+完成后如图所示： 
 
 ![2-2](pic/2-2.png)
+
+### 同步本地文件至GitHub
+
+新建一个文件夹作为你的工作区
+
+在文件夹内创建一个文件`README.md`并在里面输入`# 这是标题`（用记事本打开就行，也可以用下面的指令创建）
+
+然后用`CMD`或是`PowerShell`打开该目录（文件夹内`Shift+右键`或是用`cd 文件夹路径`指令进入）
+
+```bash
+# 直接用指令创建文本文件(PowerShell)
+echo "# 这是标题" | out-file README.md -encoding utf8
+
+# 直接用指令创建文本文件(CMD)
+chcp 65001 & echo # 这是标题 >> README.md
+
+# 初始化
+git init
+
+# 添加文件
+git add README.md
+
+# 提交
+git commit -m "添加了说明"
+
+# 添加远程仓库 记得把下面的"GitHub用户名"部分替换掉，"git-practice"表示仓库名
+git remote add origin https://github.com/GitHub用户名/git-practice.git
+
+# 推送至仓库 -u 表示设置为默认参数，以后就可以直接输入 git push 就能完成推送了
+git push -u origin master
+```
+
+`git push`时会提示输入`GitHub`账号密码，按要求填写就行
+
+![2-10](pic/2-10.png)
+
+然后打开`GitHub`看看是否成功了吧~
+
+![2-11](pic/2-11.png)
+
+----
+
+`README.md`用的是`Markdown`语法，感兴趣可以学一下，上次钉钉群里发的`Typora`软件就是一个编辑器
+
+## 作业
+
+1. 完成上述图文操作
+2. 在钉钉群发的表格内填写你的GitHub账号和邮箱，收集好后会统一邀请你们进实验室的群组，到时候需要在邮箱里接受邀请
+3. 把平时练习写的代码传到`GitHub`上（可选）
+
+（考虑到你们还有别的任务还有日常快乐，这次的作业截至到`2020-7-25 23:59:59`，慢慢完成）
