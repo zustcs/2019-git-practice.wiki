@@ -29,3 +29,7 @@
 那么废话不多说，点击下面的章节开始学习吧！
 
 ##  章节目录
+
+[第一章 了解Git](https://github.com/zustcs/2019-git-practice/wiki/%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%BA%86%E8%A7%A3Git)
+
+[第二章 Git基本操作](https://github.com/zustcs/2019-git-practice/wiki/%E7%AC%AC%E4%BA%8C%E7%AB%A0-Git%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
