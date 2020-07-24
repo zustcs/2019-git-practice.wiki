@@ -30,7 +30,7 @@
 
 ### 上传
 
-`git push`
+`git push 远程仓库名 本地分支`
 
 将`commit`过的代码上传到远程仓库
 
@@ -147,7 +147,9 @@ git config --global user.name "zhengxukun"
 
 点击`Repositories`选项卡
 
-再点击绿色的`New`
+![repo](pic/2-12.png)
+
+再点击绿色的`New`![new](pic/2-13.png)
 
 填写项目名为`git-practice`
 
@@ -189,7 +191,7 @@ git add README.md
 # 提交
 git commit -m "添加了说明"
 
-# 添加远程仓库 记得把下面的"GitHub用户名"部分替换掉，"git-practice"表示仓库名
+# 添加远程仓库并取名为origin 记得把下面的"GitHub用户名"部分替换掉，"git-practice"表示仓库名
 git remote add origin https://github.com/GitHub用户名/git-practice.git
 
 # 推送至仓库 -u 表示设置为默认参数，以后就可以直接输入 git push 就能完成推送了
