@@ -44,21 +44,21 @@
 
 下面提一点可选项：
 
-![install](pic/2-3.png)
+![install](https://i.loli.net/2020/07/24/FL9nxMTcDfm1X2s.png)
 
 勾选了`Windows Explorer integration`的话会在右键菜单栏里增加两个快捷方式
 
-![menu](pic/2-4.png)
+![menu](https://i.loli.net/2020/07/24/AWBvxXEgpTKIMYj.png)
 
 `Git GUI`提供了`Git`操作的可视化界面，基本用不到，觉得菜单里碍眼可以不勾选
 
-![ps](pic/2-7.png)
+![ps](https://i.loli.net/2020/07/24/cUBJEKRxnYTzPoA.png)
 
 `Git Bash`一般也用不太到，使用`Windows`自带的`PowerShell`也可以满足，在文件夹内`Shift+右键`就可以出现，觉得菜单里碍眼可以不勾选
 
-![ps](pic/2-5.png)
+![ps](https://i.loli.net/2020/07/24/eYM3fOA1WNUcPgn.png)
 
-![Git Bash](pic/2-6.png)
+![Git Bash](https://i.loli.net/2020/07/24/MyB39jmDzetuhK6.png)
 
 `Associate .git*` &`Associate .sh` 是为两个后缀的文件添加关联软件
 
@@ -118,9 +118,9 @@ brew install git
 
 访问[注册页面](https://github.com/join)，填写用户名、邮箱、密码
 
-![sign up](pic/2-8.png)
+![sign up](https://i.loli.net/2020/07/24/jbHXc7IDlZiJsFe.png)
 
-![verify](pic/2-9.png)
+![verify](https://i.loli.net/2020/07/24/YoTFHlv8JPyIKDO.png)
 
 验证完邮箱就可以正常使用了
 
@@ -147,9 +147,9 @@ git config --global user.name "zhengxukun"
 
 点击`Repositories`选项卡
 
-![repo](pic/2-12.png)
+![repo](https://i.loli.net/2020/07/24/WeNcqoUzE6Af1LD.png)
 
-再点击绿色的`New`![new](pic/2-13.png)
+再点击绿色的`New`![new](https://i.loli.net/2020/07/24/5IJ7aUXbt1j4RZF.png)
 
 填写项目名为`git-practice`
 
@@ -159,13 +159,13 @@ git config --global user.name "zhengxukun"
 
 - [ ] `Initialize this repository with a README`是自动生成一个`README.md`文件（不选）
 
-![2-1](pic/2-1.png)
+![2-1](https://i.loli.net/2020/07/24/RAjKGqgaQzc1PO5.png)
 
 点击`Create repository`创建项目
 
 完成后如图所示： 
 
-![2-2](pic/2-2.png)
+![2-2](https://i.loli.net/2020/07/24/xCuMV1XL2ZzdwQb.png)
 
 ### 同步本地文件至GitHub
 
@@ -200,11 +200,11 @@ git push -u origin master
 
 `git push`时会提示输入`GitHub`账号密码，按要求填写就行
 
-![2-10](pic/2-10.png)
+![2-10](https://i.loli.net/2020/07/24/KQV9zspMAHq7fuc.png)
 
 然后打开`GitHub`看看是否成功了吧~
 
-![2-11](pic/2-11.png)
+![2-11](https://i.loli.net/2020/07/24/Qzrp7KBdP2fwDoA.png)
 
 ----
 
