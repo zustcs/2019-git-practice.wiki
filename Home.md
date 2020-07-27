@@ -36,4 +36,6 @@
 
 [第三章 分支的创建与切换](https://github.com/zustcs/2019-git-practice/wiki/%E7%AC%AC%E4%B8%89%E7%AB%A0-%E5%88%86%E6%94%AF%E7%9A%84%E5%88%9B%E5%BB%BA%E4%B8%8E%E5%88%87%E6%8D%A2)
 
+[第四章 分支的合并](https://github.com/zustcs/2019-git-practice/wiki/%E7%AC%AC%E5%9B%9B%E7%AB%A0-%E5%88%86%E6%94%AF%E7%9A%84%E5%90%88%E5%B9%B6)
+
 未完待续...
